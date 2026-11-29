@@ -582,3 +582,18 @@ body > header{position:sticky!important;top:0;z-index:1000;background:var(--bg)}
 .case-comparison figcaption strong,.case-solution figcaption strong{display:block;color:#171717;margin-bottom:5px}
 .case-solution{max-width:1100px;margin:32px auto 0}
 @media(max-width:700px){.case-comparison{grid-template-columns:1fr}}
+
+/* Mobile-only clustered collage, with staggered positions around the name. */
+@media(max-width:700px){
+.reel{display:block;position:relative;height:clamp(460px,75svh,650px);min-height:0;overflow:hidden;padding:0}
+.reel .name{position:absolute;left:50%;top:49%;transform:translate(-50%,-50%);font-size:16.8vw;line-height:.82;white-space:nowrap}
+.reel .piece{position:absolute;inset:auto;width:27%!important;aspect-ratio:4/3;transform:rotate(var(--r))}
+.reel .p1{left:3%;top:22%;width:25%!important;aspect-ratio:3/4}
+.reel .p5{left:35%;top:12%;width:30%!important}
+.reel .p2{right:3%;top:25%;width:25%!important}
+.reel .p3{left:4%;top:64%;width:29%!important}
+.reel .p6{left:37%;top:70%;width:25%!important}
+.reel .p4{right:3%;top:61%;width:29%!important}
+.reel .scroll{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);white-space:nowrap}
+}
+@media(max-width:700px) and (hover:none){.reel .piece:hover img,.reel .piece:hover video{opacity:1}.reel .piece:hover .piece-label{opacity:0;visibility:hidden}}
