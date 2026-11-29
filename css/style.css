@@ -330,8 +330,8 @@ h1 {
   --bg: #faf9f6;
   --ink: #171717;
   --red: #e12b2b;
-  --blue: #247ba0;
-  --blue-muted: #57737a;
+  --blue: #555555;
+  --blue-muted: #555555;
   --line: rgba(23,23,23,.28);
 }
 body { min-height: 100vh; display: flex; flex-direction: column; }
@@ -569,7 +569,16 @@ main .copy{color:var(--ink)}
 .case-number{color:var(--red);font-size:.55em;letter-spacing:0;margin-right:.35em}
 .case-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px}
 .case-card{border-top:1px solid var(--line,#bdb8ae);padding:20px 0;min-width:0}
-.case-card svg{display:block;width:30px;height:30px;color:#57737a;margin-bottom:18px}
+.case-card svg{display:block;width:30px;height:30px;color:#555555;margin-bottom:18px}
 .case-card strong{font-size:20px}.case-card p{margin:12px 0 0}
 .case-card .goal-number{display:block;font-size:42px;color:var(--red);margin-bottom:12px}
 body > header{position:sticky!important;top:0;z-index:1000;background:var(--bg)}
+
+/* Case study screenshot comparisons */
+.case-comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:32px}
+.case-comparison figure,.case-solution figure{margin:0;min-width:0}
+.case-comparison img,.case-solution img{display:block;width:100%;height:auto;border:1px solid var(--line,#ddd)}
+.case-comparison figcaption,.case-solution figcaption{margin-top:14px;color:#555;font-size:16px;line-height:1.55}
+.case-comparison figcaption strong,.case-solution figcaption strong{display:block;color:#171717;margin-bottom:5px}
+.case-solution{max-width:1100px;margin:32px auto 0}
+@media(max-width:700px){.case-comparison{grid-template-columns:1fr}}
